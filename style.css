@@ -1,0 +1,44 @@
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+.container {
+  max-width: 500px;
+  text-align: center;
+}
+
+.btn {
+  font-size: 18px;
+  padding: 15px 30px;
+  border-radius: 10px;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.wallet {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+#status {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+#countdown {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #ffcc00;
+}
+
+#countdownTimer {
+  font-weight: bold;
+}
